@@ -21,6 +21,3 @@ detected), then one column per antigen holding the median MFI over its replicate
 In the odds-ratio files a marker is named `<antigen or summary statistic>.<isotype>`, and the
 three blocks of columns hold the odds ratio with its p-value, the Benjamini-Hochberg adjusted
 p-value and the 95% confidence interval for the Placebo, LAIV (live) and TIV (inactivated) arms.
-
-`export_from_lab_files.py` records how these files were produced from the laboratory's
-internal files; it is not needed to run the notebook.

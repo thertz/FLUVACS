@@ -1,0 +1,22 @@
+antigen,antigen_type,subtype,strain,year,spoke_label,vaccine_strain,full_HA
+rHA_21_A/WSN/1933,HA protein,H1N1,A/WSN/1933,1933,33,False,True
+rHA_1_A/USSR/90/1977,HA protein,H1N1,A/USSR/90/1977,1977,77,False,True
+rHA_4_A/Beijing/262/1995,HA protein,H1N1,A/Beijing/262/1995,1995,95,False,True
+rHA_5_A/New_Caledonia/20/1999,HA protein,H1N1,A/New Caledonia/20/1999,1999,99,False,True
+rHA_9_A/Solomon_Islands/3/2006,HA protein,H1N1,A/Solomon Islands/3/2006,2006,06,True,False
+rHA_15_A/California/07/2009,HA protein,H1N1,A/California/07/2009,2009,09,False,True
+rHA_3_A/Guizhou/54/1989,HA protein,H3N2,A/Guizhou/54/1989,1989,89,False,True
+rHA_24_A/Sydney/5/1997,HA protein,H3N2,A/Sydney/5/1997,1997,97,False,False
+rHA_8_A/Wisconsin/67/2005,HA protein,H3N2,A/Wisconsin/67/2005,2005,05,True,True
+rHA_12_A/Brisbane/10/2007,HA protein,H3N2,A/Brisbane/10/2007,2007,07,False,False
+rHA_14_A/Perth/16/2009,HA protein,H3N2,A/Perth/16/2009,2009,09a,False,True
+rHA_16_A/Victoria/210/2009,HA protein,H3N2,A/Victoria/210/2009,2009,09b,False,False
+rHA_17_A/Victoria/361/2011,HA protein,H3N2,A/Victoria/361/2011,2011,11,False,True
+rHA_18_A/Texas/50/2012,HA protein,H3N2,A/Texas/50/2012,2012,12,False,True
+rHA_19_A/Switzerland/9715293/2013,HA protein,H3N2,A/Switzerland/9715293/2013,2013,13,False,True
+rHA_2_B/Yamagata/16/1988,HA protein,B,B/Yamagata/16/1988,1988,88,False,False
+rHA_7_B/Malaysia/2506/2004,HA protein,B,B/Malaysia/2506/2004,2004,04,True,True
+rHA_10_B/Florida/4/2006,HA protein,B,B/Florida/4/2006,2006,06,False,True
+rHA_13_B/Brisbane/60/2008,HA protein,B,B/Brisbane/60/2008,2008,08,False,True
+rHA_20_B/Phuket/3073/2013,HA protein,B,B/Phuket/3073/2013,2013,13,False,False
+rNA_48_H3N2_A/Aichi/2/1968,NA protein,H3N2,A/Aichi/2/1968,1968,68,False,False

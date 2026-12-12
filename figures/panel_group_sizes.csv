@@ -1,0 +1,305 @@
+panel,isotype,antigens,timepoint,arm,group,n,infected,uninfected
+Figure 1A,IgG,HA proteins,baseline and post-vaccination (paired),Placebo,all,54,28,26
+Figure 1A,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure 1A,IgG,HA proteins,baseline and post-vaccination (paired),LAIV,all,56,29,27
+Figure 1B,IgA,HA proteins,baseline and post-vaccination (paired),Placebo,all,56,29,27
+Figure 1B,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure 1B,IgA,HA proteins,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure 1C,IgG,HA proteins,baseline and post-vaccination (paired),Placebo,all,54,28,26
+Figure 1C,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure 1C,IgG,HA proteins,baseline and post-vaccination (paired),LAIV,all,56,29,27
+Figure 1D,IgA,HA proteins,baseline and post-vaccination (paired),Placebo,all,56,29,27
+Figure 1D,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure 1D,IgA,HA proteins,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure 1E,IgG,HA proteins,baseline and post-vaccination (paired),Placebo,all,54,28,26
+Figure 1E,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure 1E,IgG,HA proteins,baseline and post-vaccination (paired),LAIV,all,56,29,27
+Figure 1F,IgA,HA proteins,baseline and post-vaccination (paired),Placebo,all,56,29,27
+Figure 1F,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure 1F,IgA,HA proteins,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure 2A,IgA,HA proteins,baseline,Placebo,all,56,29,27
+Figure 2A,IgA,HA proteins,baseline,TIV,all,51,22,29
+Figure 2A,IgA,HA proteins,baseline,LAIV,all,58,30,28
+Figure 2B,IgA,HA proteins,post-vaccination,TIV,all,51,22,29
+Figure 2B,IgA,HA proteins,post-vaccination,LAIV,all,58,30,28
+Figure 2C,IgG,HA proteins,baseline,Placebo,all,54,28,26
+Figure 2C,IgG,HA proteins,baseline,TIV,all,50,22,28
+Figure 2C,IgG,HA proteins,baseline,LAIV,all,56,29,27
+Figure 2D,IgG,HA proteins,post-vaccination,TIV,all,50,22,28
+Figure 2D,IgG,HA proteins,post-vaccination,LAIV,all,56,29,27
+Figure 2E,IgA,HA proteins,baseline,Placebo,available for the regression models,56,29,27
+Figure 2E,IgA,HA proteins,baseline,TIV,available for the regression models,51,22,29
+Figure 2E,IgA,HA proteins,baseline,LAIV,available for the regression models,58,30,28
+Figure 2E,IgG,HA proteins,baseline,Placebo,available for the regression models,54,28,26
+Figure 2E,IgG,HA proteins,baseline,TIV,available for the regression models,50,22,28
+Figure 2E,IgG,HA proteins,baseline,LAIV,available for the regression models,56,29,27
+Figure 2E,IgA,whole viruses,baseline,Placebo,available for the regression models,55,28,27
+Figure 2E,IgA,whole viruses,baseline,TIV,available for the regression models,51,22,29
+Figure 2E,IgA,whole viruses,baseline,LAIV,available for the regression models,58,30,28
+Figure 2E,IgG,whole viruses,baseline,Placebo,available for the regression models,55,28,27
+Figure 2E,IgG,whole viruses,baseline,TIV,available for the regression models,51,22,29
+Figure 2E,IgG,whole viruses,baseline,LAIV,available for the regression models,57,30,27
+Figure 3A,IgA,HA proteins,baseline,All arms,all,165,81,84
+Figure 3A,IgA,HA proteins,baseline,All arms,high,41,9,32
+Figure 3A,IgA,HA proteins,baseline,All arms,mid,83,42,41
+Figure 3A,IgA,HA proteins,baseline,All arms,low,41,30,11
+Figure 3B,IgG and IgA,HA proteins,baseline and post-vaccination (paired),TIV,Low-BIH (selected individuals),4,2,2
+Figure 3C,IgG and IgA,HA proteins,baseline and post-vaccination (paired),TIV,Mid-BIH (selected individuals),4,2,2
+Figure 3D,IgG and IgA,HA proteins,baseline and post-vaccination (paired),TIV,High-BIH (selected individuals),4,0,4
+Figure 3E,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure 3E,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure 4A,IgG,HA proteins,baseline,All arms,all,160,79,81
+Figure 4B,IgG,HA proteins,baseline,All arms,low H3N2 IgG-BIH,40,22,18
+Figure 4B,IgG,HA proteins,baseline,All arms,high H3N2 IgG-BIH,40,15,25
+Figure 4C,IgG,HA proteins,baseline,All arms,low H3N2 IgG-BIH,40,22,18
+Figure 4C,IgG,HA proteins,baseline,All arms,high H3N2 IgG-BIH,40,15,25
+Figure 5A,IgA,HA proteins,baseline,Placebo,all,56,29,27
+Figure 5A,IgA,HA proteins,baseline,Placebo,high,14,3,11
+Figure 5A,IgA,HA proteins,baseline,Placebo,mid,28,15,13
+Figure 5A,IgA,HA proteins,baseline,Placebo,low,14,11,3
+Figure 5B,IgA,HA proteins,baseline,TIV,all,51,22,29
+Figure 5B,IgA,HA proteins,baseline,TIV,high,13,0,13
+Figure 5B,IgA,HA proteins,baseline,TIV,mid,25,13,12
+Figure 5B,IgA,HA proteins,baseline,TIV,low,13,9,4
+Figure 5C,IgA,HA proteins,baseline,LAIV,all,58,30,28
+Figure 5C,IgA,HA proteins,baseline,LAIV,high,15,5,10
+Figure 5C,IgA,HA proteins,baseline,LAIV,mid,28,14,14
+Figure 5C,IgA,HA proteins,baseline,LAIV,low,15,11,4
+Figure 5D,IgA,HA proteins,baseline,Placebo,high,14,3,11
+Figure 5D,IgA,HA proteins,baseline,Placebo,mid,28,15,13
+Figure 5D,IgA,HA proteins,baseline,Placebo,low,14,11,3
+Figure 5E,IgA,HA proteins,baseline,TIV,high,13,0,13
+Figure 5E,IgA,HA proteins,baseline,TIV,mid,25,13,12
+Figure 5E,IgA,HA proteins,baseline,TIV,low,13,9,4
+Figure 5F,IgA,HA proteins,baseline,LAIV,high,15,5,10
+Figure 5F,IgA,HA proteins,baseline,LAIV,mid,28,14,14
+Figure 5F,IgA,HA proteins,baseline,LAIV,low,15,11,4
+Figure 5G,IgA,HA proteins,baseline,Placebo,high,14,4,10
+Figure 5G,IgA,HA proteins,baseline,Placebo,mid,28,14,14
+Figure 5G,IgA,HA proteins,baseline,Placebo,low,14,11,3
+Figure 5H,IgA,HA proteins,baseline,TIV,high,13,1,12
+Figure 5H,IgA,HA proteins,baseline,TIV,mid,25,11,14
+Figure 5H,IgA,HA proteins,baseline,TIV,low,13,10,3
+Figure 5I,IgA,HA proteins,baseline,LAIV,high,15,7,8
+Figure 5I,IgA,HA proteins,baseline,LAIV,mid,28,12,16
+Figure 5I,IgA,HA proteins,baseline,LAIV,low,15,11,4
+Figure 6A,IgA,HA proteins,post-vaccination,TIV,all,51,22,29
+Figure 6A,IgA,HA proteins,post-vaccination,TIV,high,13,1,12
+Figure 6A,IgA,HA proteins,post-vaccination,TIV,mid,25,13,12
+Figure 6A,IgA,HA proteins,post-vaccination,TIV,low,13,8,5
+Figure 6B,IgG,HA proteins,post-vaccination,TIV,all,50,22,28
+Figure 6B,IgG,HA proteins,post-vaccination,TIV,high,13,4,9
+Figure 6B,IgG,HA proteins,post-vaccination,TIV,mid,24,10,14
+Figure 6B,IgG,HA proteins,post-vaccination,TIV,low,13,8,5
+Figure 6C,IgA,HA proteins,post-vaccination,TIV,high,13,1,12
+Figure 6C,IgA,HA proteins,post-vaccination,TIV,mid,25,13,12
+Figure 6C,IgA,HA proteins,post-vaccination,TIV,low,13,8,5
+Figure 6D,IgG,HA proteins,post-vaccination,TIV,high,13,4,9
+Figure 6D,IgG,HA proteins,post-vaccination,TIV,mid,24,10,14
+Figure 6D,IgG,HA proteins,post-vaccination,TIV,low,13,8,5
+Figure 6E,IgA,HA proteins,post-vaccination,TIV,high,13,2,11
+Figure 6E,IgA,HA proteins,post-vaccination,TIV,mid,25,12,13
+Figure 6E,IgA,HA proteins,post-vaccination,TIV,low,13,8,5
+Figure 6F,IgG,HA proteins,post-vaccination,TIV,high,13,2,11
+Figure 6F,IgG,HA proteins,post-vaccination,TIV,mid,24,11,13
+Figure 6F,IgG,HA proteins,post-vaccination,TIV,low,13,9,4
+Figure 7A,IgA,HA proteins,baseline,Placebo,available for the regression models,56,29,27
+Figure 7A,IgA,HA proteins,baseline,TIV,available for the regression models,51,22,29
+Figure 7A,IgA,HA proteins,baseline,LAIV,available for the regression models,58,30,28
+Figure 7A,IgG,HA proteins,baseline,Placebo,available for the regression models,54,28,26
+Figure 7A,IgG,HA proteins,baseline,TIV,available for the regression models,50,22,28
+Figure 7A,IgG,HA proteins,baseline,LAIV,available for the regression models,56,29,27
+Figure 7B,IgA and IgG,HA proteins,baseline IgA and post-vaccination IgG,Placebo,measured for both isotypes,54,28,26
+Figure 7B,IgA and IgG,HA proteins,baseline IgA and post-vaccination IgG,TIV,measured for both isotypes,50,22,28
+Figure 7B,IgA and IgG,HA proteins,baseline IgA and post-vaccination IgG,LAIV,measured for both isotypes,56,29,27
+Figure S2A,IgG,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S2A,IgG,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S2A,IgG,whole viruses,baseline and post-vaccination (paired),LAIV,all,57,30,27
+Figure S2B,IgA,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S2B,IgA,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S2B,IgA,whole viruses,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S2C,IgG,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S2C,IgG,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S2C,IgG,whole viruses,baseline and post-vaccination (paired),LAIV,all,57,30,27
+Figure S2D,IgA,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S2D,IgA,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S2D,IgA,whole viruses,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S2E,IgG,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S2E,IgG,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S2E,IgG,whole viruses,baseline and post-vaccination (paired),LAIV,all,57,30,27
+Figure S2F,IgA,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S2F,IgA,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S2F,IgA,whole viruses,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S3A,IgG,HA proteins,baseline and post-vaccination (paired),Placebo,all,54,28,26
+Figure S3A,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure S3A,IgG,HA proteins,baseline and post-vaccination (paired),LAIV,all,56,29,27
+Figure S3B,IgA,HA proteins,baseline and post-vaccination (paired),Placebo,all,56,29,27
+Figure S3B,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S3B,IgA,HA proteins,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S3C,IgG,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S3C,IgG,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S3C,IgG,whole viruses,baseline and post-vaccination (paired),LAIV,all,57,30,27
+Figure S3D,IgA,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S3D,IgA,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S3D,IgA,whole viruses,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S3E,IgG,HA proteins,baseline and post-vaccination (paired),Placebo,all,54,28,26
+Figure S3E,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure S3E,IgG,HA proteins,baseline and post-vaccination (paired),LAIV,all,56,29,27
+Figure S3F,IgA,HA proteins,baseline and post-vaccination (paired),Placebo,all,56,29,27
+Figure S3F,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S3F,IgA,HA proteins,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S3G,IgG,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S3G,IgG,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S3G,IgG,whole viruses,baseline and post-vaccination (paired),LAIV,all,57,30,27
+Figure S3H,IgA,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S3H,IgA,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S3H,IgA,whole viruses,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S4A,IgG,HA proteins,baseline and post-vaccination (paired),Placebo,all,54,28,26
+Figure S4A,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure S4A,IgG,HA proteins,baseline and post-vaccination (paired),LAIV,all,56,29,27
+Figure S4B,IgA,HA proteins,baseline and post-vaccination (paired),Placebo,all,56,29,27
+Figure S4B,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S4B,IgA,HA proteins,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S4C,IgG,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S4C,IgG,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S4C,IgG,whole viruses,baseline and post-vaccination (paired),LAIV,all,57,30,27
+Figure S4D,IgA,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S4D,IgA,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S4D,IgA,whole viruses,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S4E,IgG,HA proteins,baseline and post-vaccination (paired),Placebo,all,54,28,26
+Figure S4E,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure S4E,IgG,HA proteins,baseline and post-vaccination (paired),LAIV,all,56,29,27
+Figure S4F,IgA,HA proteins,baseline and post-vaccination (paired),Placebo,all,56,29,27
+Figure S4F,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S4F,IgA,HA proteins,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S4G,IgG,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S4G,IgG,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S4G,IgG,whole viruses,baseline and post-vaccination (paired),LAIV,all,57,30,27
+Figure S4H,IgA,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S4H,IgA,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S4H,IgA,whole viruses,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S5A,IgG,HA proteins,baseline and post-vaccination (paired),Placebo,all,54,28,26
+Figure S5A,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure S5A,IgG,HA proteins,baseline and post-vaccination (paired),LAIV,all,56,29,27
+Figure S5B,IgA,HA proteins,baseline and post-vaccination (paired),Placebo,all,56,29,27
+Figure S5B,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S5B,IgA,HA proteins,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S5C,IgG,HA proteins,baseline and post-vaccination (paired),Placebo,all,54,28,26
+Figure S5C,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure S5C,IgG,HA proteins,baseline and post-vaccination (paired),LAIV,all,56,29,27
+Figure S5D,IgA,HA proteins,baseline and post-vaccination (paired),Placebo,all,56,29,27
+Figure S5D,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S5D,IgA,HA proteins,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S5E,IgG,HA proteins,baseline and post-vaccination (paired),Placebo,all,54,28,26
+Figure S5E,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure S5E,IgG,HA proteins,baseline and post-vaccination (paired),LAIV,all,56,29,27
+Figure S5F,IgA,HA proteins,baseline and post-vaccination (paired),Placebo,all,56,29,27
+Figure S5F,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S5F,IgA,HA proteins,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S6A,IgG,HA proteins,baseline and post-vaccination (paired),Placebo,all,54,28,26
+Figure S6A,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure S6A,IgG,HA proteins,baseline and post-vaccination (paired),LAIV,all,56,29,27
+Figure S6B,IgA,HA proteins,baseline and post-vaccination (paired),Placebo,all,56,29,27
+Figure S6B,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S6B,IgA,HA proteins,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S6C,IgG,HA proteins,baseline and post-vaccination (paired),Placebo,all,54,28,26
+Figure S6C,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure S6C,IgG,HA proteins,baseline and post-vaccination (paired),LAIV,all,56,29,27
+Figure S6D,IgA,HA proteins,baseline and post-vaccination (paired),Placebo,all,56,29,27
+Figure S6D,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S6D,IgA,HA proteins,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S6E,IgG,HA proteins,baseline and post-vaccination (paired),Placebo,all,54,28,26
+Figure S6E,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure S6E,IgG,HA proteins,baseline and post-vaccination (paired),LAIV,all,56,29,27
+Figure S6F,IgA,HA proteins,baseline and post-vaccination (paired),Placebo,all,56,29,27
+Figure S6F,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S6F,IgA,HA proteins,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S7A,IgG,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S7A,IgG,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S7A,IgG,whole viruses,baseline and post-vaccination (paired),LAIV,all,57,30,27
+Figure S7B,IgA,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S7B,IgA,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S7B,IgA,whole viruses,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S7C,IgG,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S7C,IgG,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S7C,IgG,whole viruses,baseline and post-vaccination (paired),LAIV,all,57,30,27
+Figure S7D,IgA,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S7D,IgA,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S7D,IgA,whole viruses,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S7E,IgG,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S7E,IgG,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S7E,IgG,whole viruses,baseline and post-vaccination (paired),LAIV,all,57,30,27
+Figure S7F,IgA,whole viruses,baseline and post-vaccination (paired),Placebo,all,55,28,27
+Figure S7F,IgA,whole viruses,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S7F,IgA,whole viruses,baseline and post-vaccination (paired),LAIV,all,58,30,28
+Figure S8A,IgA,whole viruses,baseline,Placebo,all,55,28,27
+Figure S8A,IgA,whole viruses,baseline,TIV,all,51,22,29
+Figure S8A,IgA,whole viruses,baseline,LAIV,all,58,30,28
+Figure S8B,IgA,whole viruses,post-vaccination,TIV,all,51,22,29
+Figure S8B,IgA,whole viruses,post-vaccination,LAIV,all,58,30,28
+Figure S8C,IgG,whole viruses,baseline,Placebo,all,55,28,27
+Figure S8C,IgG,whole viruses,baseline,TIV,all,51,22,29
+Figure S8C,IgG,whole viruses,baseline,LAIV,all,57,30,27
+Figure S8D,IgG,whole viruses,post-vaccination,TIV,all,51,22,29
+Figure S8D,IgG,whole viruses,post-vaccination,LAIV,all,57,30,27
+Figure S9A,IgG and IgA,HA proteins,baseline and post-vaccination (paired),TIV,Low-BIH (selected individuals),4,2,2
+Figure S9B,IgG and IgA,HA proteins,baseline and post-vaccination (paired),TIV,Mid-BIH (selected individuals),4,2,2
+Figure S9C,IgG and IgA,HA proteins,baseline and post-vaccination (paired),TIV,High-BIH (selected individuals),4,2,2
+Figure S10,IgG and IgA,HA proteins,baseline,TIV,all,50,22,28
+Figure S10,IgG and IgA,HA proteins,post-vaccination,TIV,all,50,22,28
+Figure S11A,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure S11A,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S11B,IgG,HA proteins,baseline and post-vaccination (paired),TIV,all,50,22,28
+Figure S11B,IgA,HA proteins,baseline and post-vaccination (paired),TIV,all,51,22,29
+Figure S12A,IgA,HA proteins,baseline,All arms,all,165,81,84
+Figure S12B,IgA,HA proteins,baseline,All arms,low H1N1 IgA-BIH,41,22,19
+Figure S12B,IgA,HA proteins,baseline,All arms,high H1N1 IgA-BIH,41,16,25
+Figure S12B,IgA,HA proteins,baseline,All arms,low H3N2 IgA-BIH,41,30,11
+Figure S12B,IgA,HA proteins,baseline,All arms,high H3N2 IgA-BIH,41,9,32
+Figure S12B,IgA,HA proteins,baseline,All arms,low B IgA-BIH,41,24,17
+Figure S12B,IgA,HA proteins,baseline,All arms,high B IgA-BIH,41,17,24
+Figure S12C,IgA,HA proteins,baseline,All arms,low H1N1 IgA-BIH,41,22,19
+Figure S12C,IgA,HA proteins,baseline,All arms,high H1N1 IgA-BIH,41,16,25
+Figure S12C,IgA,HA proteins,baseline,All arms,low H3N2 IgA-BIH,41,30,11
+Figure S12C,IgA,HA proteins,baseline,All arms,high H3N2 IgA-BIH,41,9,32
+Figure S12C,IgA,HA proteins,baseline,All arms,low B IgA-BIH,41,24,17
+Figure S12C,IgA,HA proteins,baseline,All arms,high B IgA-BIH,41,17,24
+Figure S13A,IgG,HA proteins,baseline,All arms,low H1N1 IgG-BIH,40,21,19
+Figure S13A,IgG,HA proteins,baseline,All arms,high H1N1 IgG-BIH,40,16,24
+Figure S13B,IgG,HA proteins,baseline,All arms,low B IgG-BIH,40,25,15
+Figure S13B,IgG,HA proteins,baseline,All arms,high B IgG-BIH,40,16,24
+Figure S13C,IgG,HA proteins,baseline,All arms,low H1N1 IgG-BIH,40,21,19
+Figure S13C,IgG,HA proteins,baseline,All arms,high H1N1 IgG-BIH,40,16,24
+Figure S13C,IgG,HA proteins,baseline,All arms,low B IgG-BIH,40,25,15
+Figure S13C,IgG,HA proteins,baseline,All arms,high B IgG-BIH,40,16,24
+Figure S14,IgG and IgA,HA proteins,post-vaccination,TIV,all,50,22,28
+Figure S15A,IgA,HA proteins,baseline,Placebo,high,14,3,11
+Figure S15A,IgA,HA proteins,baseline,Placebo,low,14,11,3
+Figure S15A,IgA,HA proteins,baseline,TIV,high,13,0,13
+Figure S15A,IgA,HA proteins,baseline,TIV,low,13,9,4
+Figure S15A,IgA,HA proteins,baseline,LAIV,high,15,5,10
+Figure S15A,IgA,HA proteins,baseline,LAIV,low,15,11,4
+Figure S15B,IgA,HA proteins,baseline,Placebo,high,14,4,10
+Figure S15B,IgA,HA proteins,baseline,Placebo,low,14,11,3
+Figure S15B,IgA,HA proteins,baseline,TIV,high,13,1,12
+Figure S15B,IgA,HA proteins,baseline,TIV,low,13,10,3
+Figure S15B,IgA,HA proteins,baseline,LAIV,high,15,7,8
+Figure S15B,IgA,HA proteins,baseline,LAIV,low,15,11,4
+Figure S16A,IgG,HA proteins,baseline,Placebo,high,14,4,10
+Figure S16A,IgG,HA proteins,baseline,Placebo,mid,26,15,11
+Figure S16A,IgG,HA proteins,baseline,Placebo,low,14,9,5
+Figure S16A,IgG,HA proteins,baseline,TIV,high,13,6,7
+Figure S16A,IgG,HA proteins,baseline,TIV,mid,24,10,14
+Figure S16A,IgG,HA proteins,baseline,TIV,low,13,6,7
+Figure S16A,IgG,HA proteins,baseline,LAIV,high,14,6,8
+Figure S16A,IgG,HA proteins,baseline,LAIV,mid,28,15,13
+Figure S16A,IgG,HA proteins,baseline,LAIV,low,14,8,6
+Figure S16B,IgG,HA proteins,baseline,Placebo,high,14,7,7
+Figure S16B,IgG,HA proteins,baseline,Placebo,mid,26,12,14
+Figure S16B,IgG,HA proteins,baseline,Placebo,low,14,9,5
+Figure S16B,IgG,HA proteins,baseline,TIV,high,13,7,6
+Figure S16B,IgG,HA proteins,baseline,TIV,mid,24,8,16
+Figure S16B,IgG,HA proteins,baseline,TIV,low,13,7,6
+Figure S16B,IgG,HA proteins,baseline,LAIV,high,14,7,7
+Figure S16B,IgG,HA proteins,baseline,LAIV,mid,28,14,14
+Figure S16B,IgG,HA proteins,baseline,LAIV,low,14,8,6

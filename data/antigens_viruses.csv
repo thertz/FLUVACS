@@ -1,0 +1,34 @@
+antigen,antigen_type,subtype,strain,year,spoke_label,vaccine_strain
+virus_15_A/WSN/1933,whole virus,H1N1,A/WSN/1933,1933,33,False
+virus_46_A/USSR/90/1977,whole virus,H1N1,A/USSR/90/1977,1977,77,False
+virus_45_A/Brazil/11/1978,whole virus,H1N1,A/Brazil/11/1978,1978,78,False
+virus_1_A/Chile/1/1983,whole virus,H1N1,A/Chile/1/1983,1983,83,False
+virus_44_A/Singapore/6/1986,whole virus,H1N1,A/Singapore/6/1986,1986,86,False
+virus_13_A/Beijing/262/1995,whole virus,H1N1,A/Beijing/262/1995,1995,95,False
+HA_virus_24_A/New_Caledonia/20/1999,whole virus,H1N1,A/New Caledonia/20/1999,1999,99,False
+HA_virus_23_A/Solomon_Islands/3/2006,whole virus,H1N1,A/Solomon Islands/3/2006,2006,06,True
+HA_virus_21_A/Brisbane/59/2007,whole virus,H1N1,A/Brisbane/59/2007,2007,07,False
+virus_56_A/Cal/2009,whole virus,H1N1,A/Cal/2009,2009,09a,False
+HA_virus_25_A/California/7/2009,whole virus,H1N1,A/California/7/2009,2009,09b,False
+HA_virus_26_A/Christchurch/16/2010,whole virus,H1N1,A/Christchurch/16/2010,2010,10,False
+virus_49_A/Bangkok/1/1979,whole virus,H3N2,A/Bangkok/1/1979,1979,79,False
+virus_54_A/Leningrad/360/1986,whole virus,H3N2,A/Leningrad/360/1986,1986,86,False
+virus_41_A/Guizhou/54/1989,whole virus,H3N2,A/Guizhou/54/1989,1989,89,False
+virus_52_A/Shandong/9/1993,whole virus,H3N2,A/Shandong/9/1993,1993,93,False
+virus_14_A/Sydney/5/1997,whole virus,H3N2,A/Sydney/5/1997,1997,97,False
+virus_43_A/Panama/2007/1999,whole virus,H3N2,A/Panama/2007/1999,1999,99,False
+HA_virus_33_A/New_York/55/2004,whole virus,H3N2,A/New York/55/2004,2004,04a,False
+virus_40_A/California/07/2004,whole virus,H3N2,A/California/07/2004,2004,04b,False
+virus_50_A/wisconsin/67/2005,whole virus,H3N2,A/wisconsin/67/2005,2005,05,True
+virus_51_A/Brisbane/10/2007,whole virus,H3N2,A/Brisbane/10/2007,2007,07,False
+virus_4_A/Perth/16/2009,whole virus,H3N2,A/Perth/16/2009,2009,09a,False
+virus_8_A/Victoria/361/2011,whole virus,H3N2,A/Victoria/361/2011,2011,11,False
+virus_10_A/Texas/50/2012,whole virus,H3N2,A/Texas/50/2012,2012,12,False
+virus_5_A/Switzerland/9715293/2013,whole virus,H3N2,A/Switzerland/9715293/2013,2013,13,False
+virus_53_B/Lee/1940,whole virus,B,B/Lee/1940,1940,40,False
+virus_55_B/Yamagata/16/1988,whole virus,B,B/Yamagata/16/1988,1988,88,False
+virus_2_B/Jiangsu/10/2003,whole virus,B,B/Jiangsu/10/2003,2003,03,False
+HA_virus_30_B/Malaysia/2506/2004,whole virus,B,B/Malaysia/2506/2004,2004,04,True
+virus_3_B/Florida/4/2006,whole virus,B,B/Florida/4/2006,2006,06,False
+virus_9_B/Massachusetts/2/2012,whole virus,B,B/Massachusetts/2/2012,2012,12,False
+virus_6_B/Phuket/3073/2013,whole virus,B,B/Phuket/3073/2013,2013,13,False
